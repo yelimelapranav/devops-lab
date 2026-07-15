@@ -1,3 +1,3 @@
 # DevOps Lab
 
-My first GitHub repository.
+My DevOps GitHub repository.
